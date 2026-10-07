@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { Mail, MapPin, Phone, ShieldCheck, ArrowRight, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
+import { Mail, MapPin, Phone, MessageSquare, Smartphone, ShieldCheck, ArrowRight, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 import { supabase } from "@/lib/supabase"; // Adjust this import path based on your folder structure
+import { CONTACT_PHONES } from "@/lib/contact";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -86,21 +87,78 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-8">
             
             <div className="bg-accent/10 border border-border p-8 rounded-3xl space-y-8 backdrop-blur-sm">
-              <h3 className="text-2xl font-bold text-foreground border-b border-border/50 pb-4">
-                Direct Contact Info
-              </h3>
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border/50 pb-4">
+                <h3 className="text-2xl font-bold text-foreground">
+                  Direct Contact Info
+                </h3>
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 w-fit">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  Call &amp; SMS Capable
+                </span>
+              </div>
               
               <ul className="space-y-6">
-                <li>
-                  <a href="tel:7148543451" className="flex items-center gap-4 group">
-                    <div className="w-12 h-12 rounded-full bg-background border border-border flex items-center justify-center group-hover:border-primary/50 group-hover:bg-primary/5 transition-all shadow-sm">
+                <li className="space-y-3">
+                  <div className="flex items-center gap-3">
+                    <div className="w-11 h-11 rounded-full bg-background border border-border flex items-center justify-center shadow-sm shrink-0">
                       <Phone className="w-5 h-5 text-primary" />
                     </div>
                     <div>
-                      <p className="text-sm text-muted-foreground font-medium mb-1">Call or Text Us</p>
-                      <p className="text-lg font-bold text-foreground group-hover:text-primary transition-colors">71459764UP</p>
+                      <p className="text-sm font-semibold text-foreground">Direct Phone &amp; SMS Lines</p>
+                      <p className="text-xs text-muted-foreground">Voice call or text message our team directly</p>
                     </div>
-                  </a>
+                  </div>
+
+                  {/* SMS & Call Informational Notice */}
+                  <div className="p-3.5 rounded-2xl bg-primary/10 border border-primary/20 text-xs text-foreground/90 flex items-start gap-2.5">
+                    <MessageSquare className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                    <p className="leading-relaxed">
+                      <strong>Call or Text (SMS):</strong> All phone lines below are fully capable of receiving both voice calls and SMS text messages. Feel free to call or text anytime!
+                    </p>
+                  </div>
+
+                  {/* Phone lines list */}
+                  <div className="space-y-2.5 pt-1">
+                    {CONTACT_PHONES.map((phone, idx) => (
+                      <div
+                        key={idx}
+                        className="p-3.5 rounded-2xl bg-background/80 border border-border hover:border-primary/50 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3 group"
+                      >
+                        <div>
+                          <div className="flex items-center gap-2">
+                            <span className="text-base font-bold text-foreground group-hover:text-primary transition-colors">
+                              {phone.display}
+                            </span>
+                            <span className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-accent text-muted-foreground">
+                              {phone.label}
+                            </span>
+                          </div>
+                          <span className="text-[11px] text-muted-foreground flex items-center gap-1 mt-0.5">
+                            <Smartphone className="w-3 h-3 text-emerald-400" /> Calls &amp; SMS Accepted
+                          </span>
+                        </div>
+
+                        <div className="flex items-center gap-2 shrink-0">
+                          <a
+                            href={phone.telHref}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground text-xs font-semibold border border-primary/20 transition-all active:scale-95"
+                            title={`Call ${phone.display}`}
+                          >
+                            <Phone className="w-3.5 h-3.5" />
+                            Call
+                          </a>
+                          <a
+                            href={phone.smsHref}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-accent hover:bg-accent/80 text-foreground text-xs font-semibold border border-border hover:border-primary/40 transition-all active:scale-95"
+                            title={`Send SMS / Text to ${phone.display}`}
+                          >
+                            <MessageSquare className="w-3.5 h-3.5 text-primary" />
+                            Text / SMS
+                          </a>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
                 </li>
                 
                 <li>

@@ -4,15 +4,19 @@ import {
   ShieldCheck, 
   CheckCircle2, 
   Network,
-  Handshake
+  Handshake,
+  ExternalLink,
+  ArrowRight
 } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
 
 export default function PartnersPage() {
   const coreValues = [
     {
       icon: <Network className="w-6 h-6 text-primary" />,
       title: "Vetted Ecosystem",
-      description: "We carefully select industry leaders across real estate, finance, and technology to ensure our network delivers unparalleled value."
+      description: "We carefully select industry leaders across real estate, finance, education, and technology to ensure our network delivers unparalleled value."
     },
     {
       icon: <ShieldCheck className="w-6 h-6 text-primary" />,
@@ -51,7 +55,7 @@ export default function PartnersPage() {
       <div className="max-w-7xl mx-auto px-6 relative z-10 w-full">
         
         {/* HERO SECTION */}
-        <div className="text-center max-w-4xl mx-auto mb-24 space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
+        <div className="text-center max-w-4xl mx-auto mb-20 space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
           <p className="text-primary text-sm font-bold uppercase tracking-widest">Strategic Alliances</p>
           
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-foreground leading-tight">
@@ -60,7 +64,7 @@ export default function PartnersPage() {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-medium max-w-2xl mx-auto">
-            Upgrade Financial Group partners with elite organizations across the nation to provide comprehensive, secure, and highly efficient wealth-building solutions.
+            Upgrade Financial Group partners with elite organizations across the nation to provide comprehensive, secure, and highly efficient wealth-building, real estate, and education solutions.
           </p>
         </div>
 
@@ -71,24 +75,98 @@ export default function PartnersPage() {
             <div className="w-16 h-1 bg-primary rounded-full mx-auto" />
           </div>
           
-          {/* Centered Flexbox for Logos */}
-          <div className="flex flex-wrap justify-center gap-6">
+          {/* Centered Grid for Partner Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             
-            {/* Capital Holdings Link */}
-            <a 
-              href="https://capitalholdingsinc.com/" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="w-full max-w-sm bg-accent/20 border border-border rounded-2xl p-8 flex items-center justify-center hover:border-primary/50 hover:bg-accent/40 backdrop-blur-sm transition-all group h-32 shadow-lg"
-            >
-              <img 
-                src="https://i0.wp.com/capitalholdingsinc.com/wp-content/uploads/2026/01/cropped-CHIwLogoTypeReversed1.png?fit=1444%2C289&ssl=1" 
-                alt="Capital Holdings, Inc." 
-                className="w-full h-full object-contain opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 brightness-125"
-              />
-            </a>
+            {/* Capital Holdings Card */}
+            <div className="bg-accent/20 border border-border rounded-3xl p-8 flex flex-col justify-between hover:border-primary/50 hover:bg-accent/40 backdrop-blur-sm transition-all duration-300 group shadow-xl">
+              <div>
+                <a 
+                  href="https://capitalholdingsinc.com/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="h-28 w-full flex items-center justify-center p-4 bg-background/40 rounded-2xl border border-border/60 group-hover:border-primary/40 transition-all mb-6"
+                >
+                  <img 
+                    src="https://i0.wp.com/capitalholdingsinc.com/wp-content/uploads/2026/01/cropped-CHIwLogoTypeReversed1.png?fit=1444%2C289&ssl=1" 
+                    alt="Capital Holdings, Inc." 
+                    className="max-h-16 w-auto object-contain opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 brightness-125"
+                  />
+                </a>
+                <div className="space-y-2">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-primary/10 text-primary border border-primary/20">
+                    Real Estate Investments
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground">Capital Holdings, Inc.</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    Strategic property acquisitions and land investment opportunities designed to build generational wealth and secure tangible assets.
+                  </p>
+                </div>
+              </div>
 
+              <div className="pt-6 mt-6 border-t border-border/50 flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href="https://capitalholdingsinc.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Visit Website <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <Link
+                  href="/investments/real-estate"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:brightness-125 transition-all"
+                >
+                  Explore Real Estate <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
 
+            {/* Aberdeen Institute Card */}
+            <div className="bg-accent/20 border border-border rounded-3xl p-8 flex flex-col justify-between hover:border-primary/50 hover:bg-accent/40 backdrop-blur-sm transition-all duration-300 group shadow-xl">
+              <div>
+                <a 
+                  href="https://www.aberdeeninstitute.com/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="h-28 w-full flex items-center justify-center p-4 bg-background/40 rounded-2xl border border-border/60 group-hover:border-primary/40 transition-all mb-6"
+                >
+                  <Image 
+                    src="/images/aberdeen-logo.png" 
+                    alt="Aberdeen Institute" 
+                    width={180}
+                    height={80}
+                    className="max-h-20 w-auto object-contain opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 drop-shadow-md"
+                  />
+                </a>
+                <div className="space-y-2">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-purple-500/10 text-purple-400 border border-purple-500/20">
+                    Healthcare &amp; Vocational Nursing
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground">Aberdeen Institute</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    Become a Licensed Vocational Nurse (LVN) in as little as 12 months. Investing in healthcare education as high-yield human capital.
+                  </p>
+                </div>
+              </div>
+
+              <div className="pt-6 mt-6 border-t border-border/50 flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href="https://www.aberdeeninstitute.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-primary transition-colors"
+                >
+                  Visit Website <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <Link
+                  href="/investments/education"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:brightness-125 transition-all"
+                >
+                  Explore Education <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
 
           </div>
         </div>

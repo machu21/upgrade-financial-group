@@ -40,13 +40,11 @@ export function ServiceHero() {
 
             <div className="absolute top-0 left-0 w-72 h-72 bg-primary/10 rounded-full blur-[80px] pointer-events-none -z-10" />
 
-            {/* Review Badge */}
+            {/* Trust Pill */}
             <div className="flex flex-wrap items-center gap-3 mb-8">
               <div className="flex items-center gap-1.5 bg-primary/10 border border-primary/20 rounded-full px-3 py-1">
-                <div className="flex text-primary">
-                  {[...Array(5)].map((_, i) => <Star key={i} className="w-3.5 h-3.5 fill-primary" />)}
-                </div>
-                <span className="text-xs font-bold text-primary">4.9</span>
+                <ShieldCheck className="w-3.5 h-3.5 text-primary" />
+                <span className="text-xs font-bold text-primary">Client-First Protection</span>
               </div>
               <span className="text-sm font-medium text-slate-500">Trusted by families across the USA</span>
             </div>
@@ -62,7 +60,7 @@ export function ServiceHero() {
               Traditional life insurance is designed for when you're gone. But real protection should support you while you're still living.
             </p>
             <p className="text-base text-slate-600 mb-8 max-w-xl leading-relaxed">
-              At Upgrade Financial Services, we specialize in policies that give you access to your death benefit if you're diagnosed with a qualifying illness.{" "}
+              At Upgrade Financial Group, we specialize in policies that give you access to your death benefit if you're diagnosed with a qualifying illness.{" "}
               <strong className="text-slate-900 font-bold">No need to die to use your policy.</strong>
             </p>
 
@@ -85,19 +83,16 @@ export function ServiceHero() {
             {/* Trust Badges */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-gray-100">
               {[
-                { top: "Best", mid: "Term Life", bottom: "Business Insider" },
-                { top: "#1 Online", mid: "Living Benefits", bottom: null },
-                { top: "Trusted", mid: "Provider", bottom: "Forbes Advisor" },
+                { top: "A-Rated", mid: "Carrier Partners", bottom: "Nationwide Network" },
+                { top: "Living", mid: "Benefits Focused", bottom: "Modern Protection" },
+                { top: "Client", mid: "First Guidance", bottom: "Dedicated Support" },
               ].map((badge, i) => (
                 <div key={i} className="flex items-center justify-center gap-2">
                   <LaurelBranch className="w-5 h-12 text-primary" />
                   <div className="flex flex-col items-center text-center">
                     <p className="text-xs font-extrabold text-slate-900 uppercase tracking-wide">{badge.top}</p>
                     <p className="text-[9px] font-bold text-primary tracking-widest uppercase my-0.5">{badge.mid}</p>
-                    {badge.bottom
-                      ? <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">{badge.bottom}</p>
-                      : <Award className="w-3.5 h-3.5 text-slate-400 mt-0.5" />
-                    }
+                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">{badge.bottom}</p>
                   </div>
                   <LaurelBranch className="w-5 h-12 text-primary scale-x-[-1]" />
                 </div>

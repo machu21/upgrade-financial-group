@@ -13,7 +13,7 @@ export default function WhyChooseUs() {
     {
       icon: ShieldCheck,
       title: "No Hidden Agendas",
-      description: "Our agents work for you, not a carrier. As independent contractors, they’re individually appointed with A-rated, trusted carriers like National Life Group — giving you access to the right fit instead of a one-size-fits-all sales pitch.",
+      description: "Our agents work for you, not a carrier. As independent contractors, they’re individually appointed with top-tier, A-rated insurance carriers — giving you access to the right fit instead of a one-size-fits-all sales pitch.",
       color: "text-emerald-400",
       bg: "bg-emerald-500/10",
       border: "border-emerald-500/20",

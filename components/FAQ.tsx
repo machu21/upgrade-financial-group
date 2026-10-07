@@ -10,7 +10,7 @@ import {
 export function FAQ() {
   const faqs = [
     {
-     question: "Why UPFinancial group",
+     question: "Why Upgrade Financial Group?",
      answer: "We concentrate on upgrading the traditional life benefits to the new and evolving living benefits. ",
     },
     {
@@ -40,6 +40,10 @@ export function FAQ() {
     {
       question: "Do you do medical assessment? ",
       answer: "NO,  it depends on the carrier if you do not have medical record there is a chance they will ask you to get one",
+    },
+    {
+      question: "Is Upgrade Financial Group affiliated with Upgrade, Inc. (upgrade.com)?",
+      answer: "No. Upgrade Financial Group is an independent life insurance and living benefits agency, founded by Benjamin Michael Angeles III. We help families protect their livelihood and build generational wealth through life insurance and living benefits. We are completely separate and not affiliated with Upgrade, Inc. (upgrade.com), which offers personal loans and banking products.",
     }
   ];
 

@@ -23,7 +23,7 @@ export function WhyWorkWithUs() {
     {
       icon: Award,
       title: "Trusted Carriers",
-      description: "Our independently licensed agents are individually appointed with A-rated carriers only,including National Life Group, Nationwide, and Mutual of Omaha.",
+      description: "Our independently licensed agents are affiliated with a number of highly rated insurance carriers, allowing us to offer a variety of solutions tailored to our clients’ needs.",
       color: "text-primary",
       bg: "bg-primary/10",
       border: "border-primary/20",

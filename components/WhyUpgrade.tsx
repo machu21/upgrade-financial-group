@@ -72,7 +72,7 @@ export function WhyUpgrade() {
     {
       icon: Star,
       title: "What Sets Us Apart",
-      description: "We are the only company that can insure anyone from a 10-day-old baby to an 88-year-old senior.",
+      description: "Comprehensive coverage options tailored for individuals and families from ages 10 to 90.",
       isCta: true,
       ctaText: "Start Today"
     },

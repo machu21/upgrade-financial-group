@@ -3,7 +3,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, MessageSquare } from "lucide-react";
+import { CONTACT_PHONES } from "@/lib/contact";
 
 export function Footer() {
   return (
@@ -64,16 +65,57 @@ and tomorrow.
 
           {/* Column 3: Contact Info */}
           <div className="space-y-6 lg:pl-8">
-            <h4 className="text-sm font-bold text-foreground uppercase tracking-widest">Contact Us</h4>
-            <ul className="space-y-5">
-              <li>
-                <a href="tel:7148543451" className="flex items-center gap-4 text-sm text-muted-foreground hover:text-foreground transition-colors group">
-                  <div className="w-10 h-10 shrink-0 rounded-full bg-accent/30 border border-border/50 flex items-center justify-center group-hover:border-primary/50 group-hover:bg-primary/10 transition-all duration-300">
-                    <Phone className="h-4 w-4 text-primary" />
+            <div className="flex items-center justify-between gap-2">
+              <h4 className="text-sm font-bold text-foreground uppercase tracking-widest">Contact Us</h4>
+              <span className="text-[10px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">
+                Call &amp; SMS Capable
+              </span>
+            </div>
+
+            <p className="text-xs text-muted-foreground -mt-3 leading-relaxed">
+              All direct lines accept both voice calls and SMS text messages:
+            </p>
+
+            <ul className="space-y-3">
+              {CONTACT_PHONES.map((phone, idx) => (
+                <li
+                  key={idx}
+                  className="flex items-center justify-between gap-2 p-2 rounded-xl bg-accent/20 border border-border/50 hover:border-primary/40 transition-colors"
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <div className="w-8 h-8 shrink-0 rounded-full bg-accent/40 border border-border/50 flex items-center justify-center">
+                      <Phone className="h-3.5 w-3.5 text-primary" />
+                    </div>
+                    <div className="min-w-0">
+                      <a
+                        href={phone.telHref}
+                        className="text-xs sm:text-sm font-bold text-foreground hover:text-primary transition-colors block truncate"
+                      >
+                        {phone.display}
+                      </a>
+                      <span className="text-[10px] text-muted-foreground">{phone.label}</span>
+                    </div>
                   </div>
-                  <span className="group-hover:translate-x-1 transition-transform duration-300">71459764UP </span>
-                </a>
-              </li>
+
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    <a
+                      href={phone.telHref}
+                      className="px-2 py-1 rounded-lg bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground text-[11px] font-semibold transition-all"
+                      title={`Call ${phone.display}`}
+                    >
+                      Call
+                    </a>
+                    <a
+                      href={phone.smsHref}
+                      className="px-2 py-1 rounded-lg bg-accent hover:bg-accent/80 text-foreground text-[11px] font-semibold border border-border hover:border-primary/40 transition-all flex items-center gap-1"
+                      title={`Send SMS to ${phone.display}`}
+                    >
+                      <MessageSquare className="w-2.5 h-2.5 text-primary" />
+                      Text
+                    </a>
+                  </div>
+                </li>
+              ))}
               <li>
                 <a href="mailto:info@upgradefinancialgroup.com" className="flex items-center gap-4 text-sm text-muted-foreground hover:text-foreground transition-colors group">
                   <div className="w-10 h-10 shrink-0 rounded-full bg-accent/30 border border-border/50 flex items-center justify-center group-hover:border-primary/50 group-hover:bg-primary/10 transition-all duration-300">
@@ -97,13 +139,16 @@ and tomorrow.
         <div className="h-px w-full bg-gradient-to-r from-transparent via-border to-transparent mb-8" />
 
         {/* LEGAL DISCLOSURE SECTION */}
-        <div className="mb-8 max-w-7xl mx-auto text-center md:text-left">
+        <div className="mb-8 max-w-7xl mx-auto text-center md:text-left space-y-2">
           <p className="text-[11px] md:text-xs leading-relaxed text-muted-foreground/50 font-normal italic">
             Upgrade Financial Group is a marketing name, not a licensed insurance agency. The 
             professionals affiliated with Upgrade Financial Group are independently licensed insurance 
             agents and independent contractors, individually licensed and appointed with the carriers 
             referenced on this site. They are not employees of Upgrade Financial Group, and Upgrade 
             Financial Group does not itself sell, underwrite, or service insurance products.
+          </p>
+          <p className="text-[11px] md:text-xs leading-relaxed text-muted-foreground/45 font-normal italic">
+            Upgrade Financial Group is an independent life insurance and living benefits marketing organization and is not affiliated with, sponsored by, or connected to Upgrade, Inc. (upgrade.com) or its banking, personal loan, or credit card services.
           </p>
         </div>
 

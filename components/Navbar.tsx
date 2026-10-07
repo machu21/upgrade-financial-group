@@ -4,12 +4,14 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, Phone, MessageSquare } from "lucide-react";
+import { CONTACT_PHONES } from "@/lib/contact";
 
 export function Navbar() {
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [isProductsOpen, setIsProductsOpen] = useState(false);
   const [isInvestmentsOpen, setIsInvestmentsOpen] = useState(false);
+  const [isPhoneMenuOpen, setIsPhoneMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [navVisible, setNavVisible] = useState(true);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -33,14 +35,79 @@ export function Navbar() {
 
       <div className="max-w-full mx-auto px-6 py-4 flex flex-col md:items-center relative">
 
-        {/* Top Right Help Text */}
+        {/* Top Right Direct Phone & SMS Lines */}
         <div className="absolute top-1 md:top-2 right-6 z-50">
-          <span className="text-[10px] md:text-[11px] font-medium text-muted-foreground">
-            {"Need help? "}
-            <a href="tel:7148543451" className="text-primary hover:underline ml-0.5">
-              {"71459764UP "}
-            </a>
-          </span>
+          <div className="relative group/phone flex items-center gap-1.5">
+            <span className="text-[10px] md:text-[11px] font-medium text-muted-foreground hidden sm:inline">
+              Call or Text (SMS):
+            </span>
+            <span className="text-[10px] md:text-[11px] font-medium text-muted-foreground sm:hidden">
+              Call/SMS:
+            </span>
+
+            {/* Quick access numbers */}
+            <div className="flex items-center gap-1.5 text-[10px] md:text-[11px] font-semibold">
+              <a href="tel:7148543451" className="text-primary hover:underline" title="Call or Text (714) 854-3451">
+                (714) 854-3451
+              </a>
+              <span className="text-muted-foreground/40 hidden md:inline">·</span>
+              <a href="tel:7149303996" className="text-primary hover:underline hidden md:inline" title="Call or Text (714) 930-3996">
+                (714) 930-3996
+              </a>
+              <span className="text-muted-foreground/40 hidden xl:inline">·</span>
+              <a href="tel:7149303962" className="text-primary hover:underline hidden xl:inline" title="Call or Text (714) 930-3962">
+                (714) 930-3962
+              </a>
+            </div>
+
+            {/* Popover trigger button */}
+            <button
+              onClick={() => setIsPhoneMenuOpen(!isPhoneMenuOpen)}
+              className="text-primary/70 hover:text-primary transition-colors p-0.5"
+              aria-label="View all phone lines and SMS options"
+              title="Click to view all lines & SMS options"
+            >
+              <ChevronDown className={`w-3 h-3 transition-transform duration-200 ${isPhoneMenuOpen ? "rotate-180" : ""}`} />
+            </button>
+
+            {/* Phone lines popover for detailed actions (Call / SMS) */}
+            <div className={`absolute top-full right-0 mt-1.5 w-64 p-3 bg-black/95 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl transition-all duration-200 z-50 ${
+              isPhoneMenuOpen ? "opacity-100 visible" : "opacity-0 invisible pointer-events-none group-hover/phone:opacity-100 group-hover/phone:visible group-hover/phone:pointer-events-auto"
+            }`}>
+              <div className="flex items-center justify-between mb-1.5">
+                <span className="text-[11px] font-bold text-foreground">Direct Lines</span>
+                <span className="text-[9px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-1.5 py-0.5 rounded-full">
+                  Call &amp; SMS
+                </span>
+              </div>
+              <p className="text-[10px] text-muted-foreground mb-2 leading-tight">
+                All lines accept both voice calls and SMS text messages:
+              </p>
+              <div className="space-y-1.5">
+                {CONTACT_PHONES.map((phone, idx) => (
+                  <div key={idx} className="flex items-center justify-between p-1.5 rounded-xl bg-white/5 border border-white/5 hover:border-primary/40 transition-colors">
+                    <span className="text-xs font-bold text-foreground">{phone.display}</span>
+                    <div className="flex items-center gap-1">
+                      <a
+                        href={phone.telHref}
+                        className="px-2 py-0.5 rounded-lg bg-primary/20 hover:bg-primary text-primary hover:text-primary-foreground text-[10px] font-semibold transition-all"
+                        title={`Call ${phone.display}`}
+                      >
+                        Call
+                      </a>
+                      <a
+                        href={phone.smsHref}
+                        className="px-2 py-0.5 rounded-lg bg-white/10 hover:bg-white/20 text-foreground text-[10px] font-semibold transition-all"
+                        title={`SMS ${phone.display}`}
+                      >
+                        SMS
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Mobile Menu Toggle Button */}
@@ -118,11 +185,11 @@ export function Navbar() {
               <div className="bg-black/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl p-2 w-64 flex flex-col">
                 <Link href="/iul" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Indexed Universal Life</Link>
                 <Link href="/whole-life" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Whole Life</Link>
-               
+
                 <Link href="/term-life" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Term Life</Link>
                 <Link href="/term-life-with-living-benefits" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Term Life With Living Benefits</Link>
-                
-                
+
+
                 {/* DESKTOP NESTED DROPDOWN: Investments */}
                 <div className="relative group/invest">
                   <button className="w-full px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors flex items-center justify-between">
@@ -135,6 +202,7 @@ export function Navbar() {
                     <div className="bg-black/90 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl p-2 w-56 flex flex-col">
                       <Link href="/investments/annuity" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Annuity</Link>
                       <Link href="/investments/real-estate" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Real Estate</Link>
+                      <Link href="/investments/education" className="px-4 py-3 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-white/5 rounded-xl transition-colors">Education</Link>
                     </div>
                   </div>
                 </div>
@@ -201,8 +269,8 @@ export function Navbar() {
                 <Link href="/whole-life" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Whole Life</Link>
                 <Link href="/term-life" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Term Life</Link>
                 <Link href="/term-life-with-living-benefits" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Term Life With Living Benefits</Link>
-                
-                
+
+
                 {/* MOBILE NESTED DROPDOWN: Investments */}
                 <div className="w-full flex flex-col items-center mt-2">
                   <button
@@ -217,6 +285,7 @@ export function Navbar() {
                     <div className="flex flex-col items-center gap-4 mt-4 bg-black/20 w-[90%] py-4 rounded-xl animate-in fade-in slide-in-from-top-2">
                       <Link href="/investments/annuity" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Annuity</Link>
                       <Link href="/investments/real-estate" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Properties Real Estate</Link>
+                      <Link href="/investments/education" onClick={() => setMobileMenuOpen(false)} className="text-base text-muted-foreground hover:text-primary">Education</Link>
                     </div>
                   )}
                 </div>
@@ -231,13 +300,52 @@ export function Navbar() {
           <Link href="/get-licensed-and-contracted" onClick={() => setMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">
             Get Licensed & Contracted
           </Link>
-          <Link href="/contact" onClick={() => setMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">
+          <Link href="/partners" onClick={() => setMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">
             Our Partners
           </Link>
 
           <Button asChild className="w-[80%] max-w-sm mt-4 shadow-lg shadow-primary/20 rounded-xl font-bold bg-primary text-primary-foreground py-6 text-lg">
             <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>How to be an agent</Link>
           </Button>
+
+          {/* Mobile Direct Lines Contact Box */}
+          <div className="w-[80%] max-w-sm mt-2 p-4 rounded-2xl bg-white/5 border border-white/10 flex flex-col gap-3 text-center">
+            <div className="flex items-center justify-center gap-1.5 text-xs font-semibold text-foreground">
+              <Phone className="w-3.5 h-3.5 text-primary" />
+              <span>Direct Lines (Call &amp; SMS)</span>
+            </div>
+            <p className="text-[11px] text-muted-foreground leading-tight">
+              All numbers support voice calls &amp; SMS text messages:
+            </p>
+            <div className="flex flex-col gap-2">
+              {CONTACT_PHONES.map((phone, idx) => (
+                <div key={idx} className="flex items-center justify-between p-2.5 rounded-xl bg-black/40 border border-white/5">
+                  <div className="text-left">
+                    <span className="text-xs font-bold text-foreground block">{phone.display}</span>
+                    <span className="text-[10px] text-muted-foreground">{phone.label}</span>
+                  </div>
+                  <div className="flex items-center gap-1.5">
+                    <a
+                      href={phone.telHref}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="px-2.5 py-1 rounded-lg bg-primary/20 text-primary text-xs font-semibold hover:bg-primary hover:text-primary-foreground transition-all flex items-center gap-1"
+                    >
+                      <Phone className="w-3 h-3" />
+                      Call
+                    </a>
+                    <a
+                      href={phone.smsHref}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="px-2.5 py-1 rounded-lg bg-white/10 text-foreground text-xs font-semibold hover:bg-white/20 transition-all flex items-center gap-1"
+                    >
+                      <MessageSquare className="w-3 h-3 text-primary" />
+                      SMS
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       )}
     </nav>

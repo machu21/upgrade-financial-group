@@ -208,9 +208,9 @@ Alzheimer’s/Dementia, and Lifetime Income Retirement. </p>
 
             <div className="flex items-center gap-4 group">
               <div className="p-3 rounded-full bg-accent/80 backdrop-blur-md text-primary group-hover:scale-110 transition-transform">
-                <Star className="h-6 w-6" />
+                <ShieldCheck className="h-6 w-6" />
               </div>
-              <p className="text-sm md:text-base font-semibold text-foreground leading-tight drop-shadow-sm">5-Star Client<br /><span className="text-foreground/70 font-normal">Experience</span></p>
+              <p className="text-sm md:text-base font-semibold text-foreground leading-tight drop-shadow-sm">Client-First<br /><span className="text-foreground/70 font-normal">Experience</span></p>
             </div>
 
           </div>

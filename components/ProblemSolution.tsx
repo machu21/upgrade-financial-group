@@ -125,7 +125,7 @@ export function ProblemSolution() {
                     "Income replacement if you can't work.",
                     "Medical bills covered without draining your savings.",
                     "Peace of mind for you and your family.",
-                    "All the benefits you receive are tax-free."
+                    "Benefits received are generally income tax-free under current tax law."
                   ].map((text, i) => (
                     <li key={i} className="flex items-start gap-4 group/item">
                       <CheckCircle2 className="w-6 h-6 text-primary shrink-0 drop-shadow-[0_0_8px_rgba(var(--color-primary),0.6)] group-hover/item:scale-110 transition-transform duration-300" />

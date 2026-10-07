@@ -91,7 +91,7 @@ export default function InvestmentsPage() {
             <span className="text-primary">Eliminate Risk.</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-            We don't gamble with your future. Our investment strategies use insurance-based vehicles that grow your money with zero downside — protecting your family while building lasting wealth.
+            We don't gamble with your future. Our strategies use insurance-based vehicles designed with built-in downside protection — protecting your principal against market downturns while building lasting wealth.
           </p>
 
           {/* Stat pills */}

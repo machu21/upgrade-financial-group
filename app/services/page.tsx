@@ -1,8 +1,20 @@
+import type { Metadata } from "next";
 import { ServiceHero } from "@/components/service/ServiceHero";
 import { LivingBenefits } from "@/components/service/LivingBenefits";
 import { ComprehensiveServices } from "@/components/service/ComprehensiveServices";
 import { WhoItsFor } from "@/components/service/WhoItsFor"; 
 import { HowWeWork } from "@/components/service/HowWeWork";
+
+export const metadata: Metadata = {
+  title: "Life Insurance & Financial Services",
+  description:
+    "Explore living benefits life insurance, Indexed Universal Life (IUL), whole life, term life, final expense, and annuities from Upgrade Financial Group.",
+  openGraph: {
+    title: "Life Insurance & Financial Services | Upgrade Financial Group",
+    description:
+      "Modern living benefits, Indexed Universal Life, and generational wealth strategies tailored by independent insurance advisors.",
+  },
+};
 
 export default function ServicesPage() {
   return (
