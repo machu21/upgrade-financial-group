@@ -47,15 +47,15 @@ export function Navbar() {
 
             {/* Quick access numbers */}
             <div className="flex items-center gap-1.5 text-[10px] md:text-[11px] font-semibold">
-              <a href="tel:7148543451" className="text-primary hover:underline" title="Call or Text (714) 854-3451">
+              <a href="tel:7148543451" className="text-primary hover:underline" title="Call or Text Main Office (714) 854-3451">
                 (714) 854-3451
               </a>
               <span className="text-muted-foreground/40 hidden md:inline">·</span>
-              <a href="tel:7149303996" className="text-primary hover:underline hidden md:inline" title="Call or Text (714) 930-3996">
+              <a href="tel:7149303996" className="text-primary hover:underline hidden md:inline" title="Call or Text Benjamin (Founder): (714) 930-3996">
                 (714) 930-3996
               </a>
               <span className="text-muted-foreground/40 hidden xl:inline">·</span>
-              <a href="tel:7149303962" className="text-primary hover:underline hidden xl:inline" title="Call or Text (714) 930-3962">
+              <a href="tel:7149303962" className="text-primary hover:underline hidden xl:inline" title="Call or Text CEO: (714) 930-3962">
                 (714) 930-3962
               </a>
             </div>
@@ -86,7 +86,10 @@ export function Navbar() {
               <div className="space-y-1.5">
                 {CONTACT_PHONES.map((phone, idx) => (
                   <div key={idx} className="flex items-center justify-between p-1.5 rounded-xl bg-white/5 border border-white/5 hover:border-primary/40 transition-colors">
-                    <span className="text-xs font-bold text-foreground">{phone.display}</span>
+                    <div>
+                      <span className="text-xs font-bold text-foreground block">{phone.display}</span>
+                      <span className="text-[10px] text-muted-foreground block">{phone.label}</span>
+                    </div>
                     <div className="flex items-center gap-1">
                       <a
                         href={phone.telHref}

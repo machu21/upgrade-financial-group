@@ -101,6 +101,26 @@ export function ExecutiveLeadership() {
               <span>Maristel Bautista-Angeles (CEO)</span>
             </button>
           </div>
+
+          {/* Quick Direct Access Phone Numbers */}
+          <div className="pt-2 flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-xs text-muted-foreground">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Founder Benjamin:{" "}
+              <a href="tel:7149303996" className="text-primary font-bold hover:underline" title="Call or Text Benjamin (714) 930-3996">
+                (714) 930-3996
+              </a>
+            </span>
+            <span className="hidden sm:inline text-border">•</span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              CEO Maristel:{" "}
+              <a href="tel:7149303962" className="text-primary font-bold hover:underline" title="Call or Text CEO (714) 930-3962">
+                (714) 930-3962
+              </a>
+            </span>
+            <span className="text-[10px] text-muted-foreground/75 hidden md:inline">(Calls &amp; SMS)</span>
+          </div>
         </div>
 
         {/* ── PROFILE 1: BENJAMIN MICHAEL ANGELES III (FOUNDER) ── */}
@@ -120,6 +140,7 @@ export function ExecutiveLeadership() {
                 {/* Photo Card */}
                 <div className="relative group rounded-[2.2rem] p-2 bg-gradient-to-b from-primary/30 via-border/50 to-border/30 border border-primary/20 shadow-2xl overflow-hidden">
                   <div className="relative rounded-[1.9rem] overflow-hidden aspect-[3/4] bg-accent/40">
+                    {/* Photo Card - Cropped portrait without pants */}
                     <Image
                       src="/images/leadership/benjamin-angeles.jpg"
                       alt="Benjamin Michael Angeles III - Founder of Upgrade Financial Group"
@@ -159,6 +180,17 @@ export function ExecutiveLeadership() {
                       <p className="text-[11px] text-muted-foreground pt-1">
                         Independent Life Insurance &amp; Living Benefits Advocate
                       </p>
+                      <div className="pt-2 mt-2 border-t border-white/10 flex items-center justify-between">
+                        <span className="text-[11px] text-zinc-300 font-medium">Direct Line (Call / SMS):</span>
+                        <a
+                          href="tel:7149303996"
+                          className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                          title="Call or Text (714) 930-3996"
+                        >
+                          <Phone className="w-3 h-3" />
+                          (714) 930-3996
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -268,11 +300,11 @@ export function ExecutiveLeadership() {
                     Schedule Free Consultation <ArrowRight className="w-4 h-4" />
                   </Link>
                   <a
-                    href="tel:7148543451"
+                    href="tel:7149303996"
                     className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent/60 border border-border text-foreground font-bold text-sm hover:border-primary/50 hover:bg-accent transition-all"
                   >
                     <Phone className="w-4 h-4 text-primary" />
-                    Call or Text: (714) 854-3451
+                    Call or Text: (714) 930-3996
                   </a>
                 </div>
 
@@ -357,9 +389,16 @@ export function ExecutiveLeadership() {
                   >
                     Join Our Organization <ArrowRight className="w-4 h-4" />
                   </Link>
+                  <a
+                    href="tel:7149303962"
+                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent/60 border border-border text-foreground font-bold text-sm hover:border-primary/50 hover:bg-accent transition-all"
+                  >
+                    <Phone className="w-4 h-4 text-primary" />
+                    Call or Text: (714) 930-3962
+                  </a>
                   <Link
                     href="/form"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent/60 border border-border text-foreground font-bold text-sm hover:border-primary/50 hover:bg-accent transition-all"
+                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent/40 border border-border/80 text-foreground font-bold text-sm hover:border-primary/50 hover:bg-accent transition-all"
                   >
                     Schedule Consultation
                   </Link>
@@ -411,6 +450,17 @@ export function ExecutiveLeadership() {
                       <p className="text-[11px] text-muted-foreground pt-1">
                         Organizational Culture, Agent Empowerment &amp; Client Care
                       </p>
+                      <div className="pt-2 mt-2 border-t border-white/10 flex items-center justify-between">
+                        <span className="text-[11px] text-zinc-300 font-medium">Direct Line (Call / SMS):</span>
+                        <a
+                          href="tel:7149303962"
+                          className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                          title="Call or Text (714) 930-3962"
+                        >
+                          <Phone className="w-3 h-3" />
+                          (714) 930-3962
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>

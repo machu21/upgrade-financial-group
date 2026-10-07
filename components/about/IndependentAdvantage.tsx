@@ -57,13 +57,12 @@ export function IndependentAdvantage() {
             <div className="md:col-span-4">
               <span className="text-xs uppercase tracking-widest text-muted-foreground font-bold">Standard Feature</span>
             </div>
-            <div className="md:col-span-4 p-4 rounded-2xl bg-accent/20 border border-border/50 text-center">
+            <div className="md:col-span-4 p-4 rounded-2xl bg-accent/20 border border-border/50 text-center flex flex-col justify-center min-h-[72px]">
               <span className="text-xs uppercase tracking-widest text-muted-foreground/80 font-bold block">Traditional Captive Agents</span>
               <span className="text-xs text-muted-foreground/60">(Single Company)</span>
             </div>
-            <div className="md:col-span-4 p-4 rounded-2xl bg-primary/15 border border-primary/30 text-center shadow-md">
+            <div className="md:col-span-4 p-4 rounded-2xl bg-primary/15 border border-primary/30 text-center shadow-md flex flex-col justify-center min-h-[72px]">
               <span className="text-xs uppercase tracking-widest text-primary font-extrabold block">Upgrade Financial Group</span>
-              <span className="text-xs text-primary/80 font-medium">(Independent Brokerage)</span>
             </div>
           </div>
 

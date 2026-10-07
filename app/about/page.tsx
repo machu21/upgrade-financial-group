@@ -143,7 +143,7 @@ export default function AboutPage() {
         {/* ── 3. EXECUTIVE LEADERSHIP SPOTLIGHTS (BENJAMIN & MARISTEL) ── */}
         <ExecutiveLeadership />
 
-        {/* ── 3. THE INDEPENDENT BROKER ADVANTAGE ── */}
+        {/* ── 4. THE INDEPENDENT ADVANTAGE ── */}
         <IndependentAdvantage />
 
         {/* ── 4. OUR 4 CORE GUIDING PILLARS ── */}
