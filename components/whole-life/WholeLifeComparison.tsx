@@ -64,7 +64,7 @@ export function WholeLifeComparison() {
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-primary/10 border border-primary/20 text-primary font-bold text-xs tracking-widest uppercase">
             <Shield className="w-3.5 h-3.5" />
-            Strategic Architecture
+            Side-by-Side Comparison
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">
@@ -132,7 +132,7 @@ export function WholeLifeComparison() {
             <div className="p-5 rounded-2xl bg-emerald-500/5 border border-emerald-500/20 space-y-2">
               <h4 className="text-sm font-extrabold text-emerald-400 uppercase tracking-wide">Choose Whole Life If:</h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                You want 100% ironclad contractual guarantees, a fixed budget that never changes, guaranteed cash value, and dividends to leave a permanent legacy.
+                You want strong contractual guarantees, a fixed budget that never changes, guaranteed cash value, and dividends to leave a permanent legacy.
               </p>
             </div>
 

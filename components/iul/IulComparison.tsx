@@ -25,7 +25,7 @@ export function IulComparison() {
       iul: true,
       iulText: "High flexible limits (no IRS annual cap)",
       traditional401k: false,
-      traditional401kText: "Strict IRS cap ($23,500/yr for 2024)",
+      traditional401kText: "Strict annual IRS contribution caps",
       term: false,
       termText: "Premium only (no savings)",
     },
@@ -66,7 +66,7 @@ export function IulComparison() {
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-primary/10 text-primary font-bold text-xs tracking-widest uppercase border border-primary/20">
             <Scale className="w-3.5 h-3.5 text-primary" />
-            Strategic Vehicle Comparison
+            Side-by-Side Comparison
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">
             IUL vs. <span className="text-primary">401(k) & Term Life</span>

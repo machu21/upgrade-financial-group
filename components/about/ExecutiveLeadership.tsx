@@ -14,10 +14,12 @@ import {
   CheckCircle2,
   ArrowRight,
   Phone,
+  Mail,
   GraduationCap,
   Layers,
   HeartHandshake,
 } from "lucide-react";
+import { CONTACT_EMAIL, CONTACT_EMAIL_HREF } from "@/lib/contact";
 
 export function ExecutiveLeadership() {
   const [activeTab, setActiveTab] = useState<"all" | "benjamin" | "maristel">("all");
@@ -120,6 +122,15 @@ export function ExecutiveLeadership() {
               </a>
             </span>
             <span className="text-[10px] text-muted-foreground/75 hidden md:inline">(Calls &amp; SMS)</span>
+            <span className="hidden sm:inline text-border">•</span>
+            <a
+              href={CONTACT_EMAIL_HREF}
+              className="inline-flex items-center gap-1.5 text-primary font-bold hover:underline"
+              title={`Email ${CONTACT_EMAIL}`}
+            >
+              <Mail className="w-3.5 h-3.5" />
+              {CONTACT_EMAIL}
+            </a>
           </div>
         </div>
 
@@ -140,7 +151,6 @@ export function ExecutiveLeadership() {
                 {/* Photo Card */}
                 <div className="relative group rounded-[2.2rem] p-2 bg-gradient-to-b from-primary/30 via-border/50 to-border/30 border border-primary/20 shadow-2xl overflow-hidden">
                   <div className="relative rounded-[1.9rem] overflow-hidden aspect-[3/4] bg-accent/40">
-                    {/* Photo Card - Cropped portrait without pants */}
                     <Image
                       src="/images/leadership/benjamin-angeles.jpg"
                       alt="Benjamin Michael Angeles III - Founder of Upgrade Financial Group"
@@ -450,16 +460,29 @@ export function ExecutiveLeadership() {
                       <p className="text-[11px] text-muted-foreground pt-1">
                         Organizational Culture, Agent Empowerment &amp; Client Care
                       </p>
-                      <div className="pt-2 mt-2 border-t border-white/10 flex items-center justify-between">
-                        <span className="text-[11px] text-zinc-300 font-medium">Direct Line (Call / SMS):</span>
-                        <a
-                          href="tel:7149303962"
-                          className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
-                          title="Call or Text (714) 930-3962"
-                        >
-                          <Phone className="w-3 h-3" />
-                          (714) 930-3962
-                        </a>
+                      <div className="pt-2 mt-2 border-t border-white/10 space-y-1.5">
+                        <div className="flex items-center justify-between">
+                          <span className="text-[11px] text-zinc-300 font-medium">Direct Line (Call / SMS):</span>
+                          <a
+                            href="tel:7149303962"
+                            className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                            title="Call or Text (714) 930-3962"
+                          >
+                            <Phone className="w-3 h-3" />
+                            (714) 930-3962
+                          </a>
+                        </div>
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-[11px] text-zinc-300 font-medium shrink-0">Email:</span>
+                          <a
+                            href={CONTACT_EMAIL_HREF}
+                            className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1 truncate"
+                            title={`Email ${CONTACT_EMAIL}`}
+                          >
+                            <Mail className="w-3 h-3 shrink-0" />
+                            <span className="truncate">{CONTACT_EMAIL}</span>
+                          </a>
+                        </div>
                       </div>
                     </div>
                   </div>

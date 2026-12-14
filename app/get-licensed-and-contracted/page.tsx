@@ -25,8 +25,8 @@ export default function JoinTheTeamPage() {
     },
     {
       icon: <Users className="w-6 h-6 text-primary" />,
-      title: "Elite Mentorship",
-      description: "Tap into the experience of top producers. We provide the blueprint, you provide the work ethic."
+      title: "Hands-On Mentorship",
+      description: "Learn directly from experienced producers who share practical systems, field guidance, and ongoing coaching."
     },
     {
       icon: <TrendingUp className="w-6 h-6 text-primary" />,
@@ -127,7 +127,7 @@ export default function JoinTheTeamPage() {
             <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4">The Best of Both Worlds</h2>
             <div className="w-16 h-1 bg-primary rounded-full mx-auto mb-6" />
             <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-              Enjoy the freedom of being an independent business owner without sacrificing the infrastructure and support of a massive agency.
+              Enjoy the freedom of running your own business while leaning on the training, systems, and support of an experienced organization.
             </p>
           </div>
 
@@ -165,7 +165,7 @@ export default function JoinTheTeamPage() {
               Ready to take control of your financial future?
             </h2>
             <p className="text-lg text-muted-foreground mb-10 leading-relaxed font-medium">
-              Whether you are a seasoned producer looking for better support, or a newly licensed agent looking for the right mentorship, Upgrade Financial Group is your platform for scale.
+              Whether you are a seasoned producer looking for stronger support or a newly licensed agent looking for real mentorship, Upgrade Financial Group gives you room to build and grow.
             </p>
             <Link
               href="/contact"

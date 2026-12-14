@@ -80,14 +80,14 @@ const services = [
     id: "child",
     title: "Child Protection",
     description:
-      "No parent wants to think about worst-case scenarios — but the greatest act of love is making sure your children are protected no matter what happens. We help families put lifelong financial protection in place, starting as early as possible.",
+      "No parent wants to think about worst-case scenarios, but one of the strongest steps you can take is putting lifelong financial protection in place for your children early.",
     image: "https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=1000&q=80",
     details: [
-      "TAX-FREE WEALTH TRANSFER TO BENEFICIARIES — Life insurance death benefits are generally received income tax-free by your named beneficiaries — bypassing probate entirely. Your loved ones receive their inheritance quickly and in full, without waiting months for court proceedings or losing a portion to unnecessary taxation.",
-      "PROBATE AVOIDANCE — Assets that go through probate can be tied up in court for months or even years, draining your estate through legal fees and delays. A life insurance-based estate plan transfers assets directly to beneficiaries outside of probate — giving your family immediate access when they need it most.",
-      "ESTATE LIQUIDITY — Many estates — especially those that include a home, business, or investment property — lack the liquid cash needed to cover estate taxes and settlement costs. A life insurance policy provides an immediate cash infusion so your heirs don't have to sell valuable assets at a loss just to settle the estate.",
-      "LIVING BENEFITS — Our policies with Living Benefits allow you to access a portion of your benefit if diagnosed with a qualifying critical, chronic, or terminal illness — covering care costs without depleting savings or liquidating assets, preserving more of your estate for the people you love.",
-      "EQUALIZING INHERITANCE AMONG HEIRS — When an estate includes illiquid assets like a business or property that one heir will inherit, life insurance can be used to provide an equivalent financial benefit to other heirs — eliminating conflict, ensuring fairness, and keeping family relationships intact.",
+      "LOCKED-IN CHILDHOOD RATES — Starting a policy early secures lower premiums that stay level for life, protecting your child before age or future health changes raise costs.",
+      "GUARANTEED FUTURE INSURABILITY — Permanent coverage helps protect your child's ability to stay insured as an adult, even if an unexpected medical diagnosis arises later in life.",
+      "LONG-TERM CASH VALUE — Cash value accumulates tax-deferred over decades and can later help with college costs, a first home down payment, or starting a business.",
+      "LIVING BENEFITS PROTECTION — Qualifying policies include living benefits that can provide financial support if a covered serious illness occurs.",
+      "FLEXIBLE OWNERSHIP TRANSFER — Ownership can be passed to your child in adulthood, giving them a head start with a funded, permanent financial foundation.",
     ],
   },
 
@@ -95,7 +95,7 @@ const services = [
     id: "estate",
     title: "Estate Planning",
     description:
-      "Organizing your assets for a seamless and protected transfer to your beneficiaries. We help ensure your wishes are honored and your loved ones are taken care of — without unnecessary legal complexity or tax burden.",
+      "Organizing your assets for a clear, protected transfer to your beneficiaries. We help ensure your wishes are honored and your loved ones are taken care of without unnecessary legal delays or tax burden.",
     image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1000&q=80",
     details: [
       "Guidance on establishing Wills and Living Trusts to clearly define your wishes and protect your assets.",

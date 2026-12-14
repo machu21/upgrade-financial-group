@@ -38,8 +38,8 @@ export function FAQ() {
       answer: "In most cases, living benefits are received tax-free. Always consult a tax professional.",
     },
     {
-      question: "Do you do medical assessment? ",
-      answer: "NO,  it depends on the carrier if you do not have medical record there is a chance they will ask you to get one",
+      question: "Do you do medical assessment?",
+      answer: "No, it depends on the carrier. If you do not have recent medical records on file, the carrier may request an exam.",
     },
     {
       question: "Is Upgrade Financial Group affiliated with Upgrade, Inc. (upgrade.com)?",
@@ -50,7 +50,7 @@ export function FAQ() {
   return (
     <section className="relative py-28 overflow-hidden">
 
-      {/* 🌌 Background Image */}
+      {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
           src="/images/question-mark-bg.jpg"
@@ -61,7 +61,7 @@ export function FAQ() {
         <div className="absolute inset-0 bg-gradient-to-b from-background/95 via-background/85 to-background/95" />
       </div>
 
-      {/* 💫 Glow Effects */}
+      {/* Glow Effects */}
       <div className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/20 blur-[120px] opacity-30 pointer-events-none" />
 
       {/* Content */}
@@ -87,19 +87,13 @@ export function FAQ() {
             <AccordionItem
               key={index}
               value={`item-${index}`}
-              /* CHANGED: 
-                 1. Normal State: bg-white/5, text-foreground (dark theme)
-                 2. Open State: bg-white, border-white, shadow-xl (light theme)
-              */
               className="group rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl px-6 transition-all duration-300 hover:border-primary/40 hover:bg-white/10 data-[state=open]:border-white data-[state=open]:bg-white data-[state=open]:shadow-2xl"
             >
               
-              {/* CHANGED: Added data-[state=open]:text-slate-900 so the question turns dark when open */}
               <AccordionTrigger className="text-left text-lg font-semibold text-foreground py-6 transition-colors duration-200 group-hover:text-primary data-[state=open]:text-slate-900 data-[state=open]:hover:text-primary">
                 {faq.question}
               </AccordionTrigger>
 
-              {/* CHANGED: Changed text-muted-foreground to text-slate-600 so the answer is dark gray against the white background */}
               <AccordionContent className="text-slate-600 leading-relaxed text-base pb-6 pr-4 animate-in fade-in-0 slide-in-from-top-2 duration-300 font-medium">
                 {faq.answer}
               </AccordionContent>

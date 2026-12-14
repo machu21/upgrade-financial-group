@@ -69,7 +69,7 @@ export function WholeLifeHero() {
           
           <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-bold tracking-widest uppercase backdrop-blur-md">
             <Award className="w-3.5 h-3.5" />
-            Timeless Foundation of Generational Certainty
+            Permanent Protection Built to Last
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-foreground leading-[1.08]">

@@ -101,23 +101,23 @@ export default function EducationInvestmentsPage() {
   const investmentPillars = [
     {
       icon: <GraduationCap className="w-6 h-6 text-primary" />,
-      title: "High-Yield Human Capital",
-      desc: "Financial wealth begins with earning capacity. Investing in specialized healthcare vocational credentials delivers an immediate, lifelong increase in your wage ceiling.",
+      title: "Stronger Earning Potential",
+      desc: "Building wealth starts with what you earn. Completing an accredited healthcare program can meaningfully raise your long-term income.",
     },
     {
       icon: <Clock className="w-6 h-6 text-primary" />,
       title: "Fast-Track 12-Month Program",
-      desc: "Complete comprehensive vocational nursing (LVN) instruction and rigorous clinical training in as little as 12 months — entering high-demand careers rapidly without years of stalled momentum.",
+      desc: "Complete vocational nursing (LVN) coursework and clinical training in as little as 12 months, so you can enter the workforce without spending years in school.",
     },
     {
       icon: <DollarSign className="w-6 h-6 text-primary" />,
-      title: "Strategic Tuition Financing",
-      desc: "Upgrade Financial Group guides candidates with structured funding options, income-linked tuition strategies, and financial literacy to prevent toxic student debt.",
+      title: "Practical Tuition Planning",
+      desc: "Upgrade Financial Group walks candidates through structured funding options and practical financial planning to keep education debt manageable.",
     },
     {
       icon: <HeartPulse className="w-6 h-6 text-primary" />,
-      title: "Recession-Resilient Industry",
-      desc: "Healthcare remains among the fastest-growing and most resilient economic sectors nationwide, guaranteeing ongoing employment demand and career mobility.",
+      title: "Steady Healthcare Demand",
+      desc: "Healthcare remains one of the most resilient job markets nationwide, offering consistent hiring demand and room to advance.",
     },
   ];
 
@@ -127,7 +127,7 @@ export default function EducationInvestmentsPage() {
     "Comprehensive NCLEX-PN board examination preparation",
     "Accredited vocational instruction located in Van Nuys, California",
     "Personalized admissions counseling and student career guidance",
-    "Synergistic tuition advisory powered by Upgrade Financial Group",
+    "Dedicated tuition planning support from Upgrade Financial Group",
   ];
 
   return (
@@ -322,10 +322,10 @@ export default function EducationInvestmentsPage() {
               <div className="inline-block p-3 rounded-2xl bg-primary/10 text-primary">
                 <Award className="w-8 h-8" />
               </div>
-              <h3 className="text-xl font-bold text-foreground">Direct Admissions Pipeline</h3>
+              <h3 className="text-xl font-bold text-foreground">Direct Admissions Support</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Connect directly through Upgrade Financial Group to unlock priority admissions review, personalized
-                tuition advisory, and holistic financial guidance.
+                Connect through Upgrade Financial Group for priority admissions review, personalized
+                tuition planning, and clear financial guidance.
               </p>
               <div className="pt-2">
                 <a
@@ -355,8 +355,8 @@ export default function EducationInvestmentsPage() {
                   Our Strategic Partner
                 </h2>
                 <p className="text-muted-foreground text-base leading-relaxed">
-                  We collaborate with premier educational institutions to make impactful career training accessible.
-                  Submit your details to receive full program information, catalog disclosures, and tuition consultation.
+                  We work with accredited educational institutions to make practical career training accessible.
+                  Submit your details to receive program information, catalog disclosures, and a tuition consultation.
                 </p>
               </div>
 

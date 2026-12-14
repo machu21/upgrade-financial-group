@@ -14,7 +14,7 @@ import {
   Pencil,
   AlertCircle
 } from "lucide-react";
-import { supabase } from "@/lib/supabase"; // Make sure this path matches your setup
+import { supabase } from "@/lib/supabase";
 
 export default function IulQuiz() {
   const [step, setStep] = useState(1);

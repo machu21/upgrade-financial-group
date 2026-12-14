@@ -13,7 +13,7 @@ import {
   AlertCircle
 } from "lucide-react";
 import Link from "next/link";
-import { supabase } from "@/lib/supabase"; // Make sure this path matches your setup
+import { supabase } from "@/lib/supabase";
 
 export default function RealEstatePage() {
   // State for the Affiliate Form
@@ -66,12 +66,12 @@ export default function RealEstatePage() {
     {
       icon: <Users className="w-6 h-6 text-primary" />,
       title: "Expert Network Access",
-      description: "Gain access to a vetted ecosystem of real estate professionals, from acquisition specialists to property managers, all dedicated to your success."
+      description: "Work with a vetted network of real estate professionals, from acquisition specialists to property managers."
     },
     {
       icon: <Workflow className="w-6 h-6 text-primary" />,
-      title: "Seamless Integration",
-      description: "We bridge the gap between life insurance protection and real estate investing, offering a unified strategy for generational wealth."
+      title: "Connected Strategy",
+      description: "We pair life insurance protection with real estate investing so your long-term wealth plan works together."
     }
   ];
 
@@ -103,7 +103,7 @@ export default function RealEstatePage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
           <div className="space-y-8">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-bold tracking-wide uppercase">
-              <Zap className="w-4 h-4" /> Real Estate Automation
+              <Zap className="w-4 h-4" /> Property &amp; Land Investing
             </div>
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground leading-[1.1]">
@@ -166,7 +166,7 @@ export default function RealEstatePage() {
               <div>
                 <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4 tracking-tight">Our Strategic Partners</h2>
                 <p className="text-muted-foreground text-lg leading-relaxed">
-                  We collaborate with industry leaders to provide unparalleled value. Join our network and scale your real estate operations with us.
+                  We work with experienced real estate partners to bring solid property and land opportunities to our clients.
                 </p>
               </div>
               
@@ -187,9 +187,9 @@ export default function RealEstatePage() {
               {!isAffiliateSuccess ? (
                 <form onSubmit={handleAffiliateSubmit} className="space-y-6 animate-in fade-in duration-500">
                   <div>
-                    <h3 className="text-2xl font-bold text-foreground mb-2">Want to own a land?</h3>
+                    <h3 className="text-2xl font-bold text-foreground mb-2">Interested in Owning Land?</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">
-                      Partner with Capital Holdings, Inc. and Upgrade Financial Group to unlock exclusive real estate investment opportunities.
+                      Connect with Capital Holdings, Inc. and Upgrade Financial Group to explore real estate and land investment opportunities.
                     </p>
                   </div>
                   

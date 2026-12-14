@@ -12,6 +12,7 @@ export function WhyUpgrade() {
   const [errorMessage, setErrorMessage] = useState("");
   const [focused, setFocused] = useState<string | null>(null);
   const [formData, setFormData] = useState({ name: "", email: "", phone: "", zip_code: "", message: "" });
+  const [submittedInfo, setSubmittedInfo] = useState({ firstName: "", email: "" });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -27,12 +28,16 @@ export function WhyUpgrade() {
             email: formData.email,
             phone: formData.phone,
             zip_code: formData.zip_code,
-            message: formData.message || "Joined the crusade via Why Upgrade form."
+            message: formData.message || "Joined the mission via Why Upgrade form."
           }
         ]);
 
       if (error) throw error;
 
+      setSubmittedInfo({
+        firstName: formData.name.trim().split(" ")[0] || "there",
+        email: formData.email.trim(),
+      });
       setIsSubmitted(true);
       setFormData({ name: "", email: "", phone: "", zip_code: "", message: "" });
     } catch (error: any) {
@@ -122,8 +127,10 @@ export function WhyUpgrade() {
                         <CheckCircle2 className="w-8 h-8 text-emerald-500" />
                       </div>
                       <div>
-                        <p className="text-lg font-bold text-foreground">You're in the crusade.</p>
-                        <p className="text-muted-foreground mt-1">Thank you, {formData.name.split(" ")[0]}. We'll be in touch at {formData.email}.</p>
+                        <p className="text-lg font-bold text-foreground">Request received.</p>
+                        <p className="text-muted-foreground mt-1">
+                          Thank you, {submittedInfo.firstName}. We&apos;ll be in touch at {submittedInfo.email}.
+                        </p>
                       </div>
                     </div>
                   ) : (

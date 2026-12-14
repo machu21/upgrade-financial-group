@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-// 1. Import the component
-import { GoogleAnalytics } from '@next/third-parties/google'; 
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -56,6 +56,7 @@ const jsonLd = {
   disambiguatingDescription:
     "Upgrade Financial Group is an independent life insurance agency specializing in living benefits, IUL policies, and retirement protection. It is NOT affiliated with, sponsored by, or connected to Upgrade, Inc. (upgrade.com, provider of personal loans and banking).",
   url: "https://www.upgradefinancialgroup.com",
+  email: CONTACT_EMAIL,
   telephone: [
     "+1-714-854-3451",
     "+1-714-930-3996",
@@ -102,7 +103,6 @@ export default function RootLayout({
 
         <Footer />
 
-        {/* 2. Add the component with your Measurement ID */}
         <GoogleAnalytics gaId="G-LTVJ5WSCZF" />
 
       </body>

@@ -7,6 +7,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { HelpCircle } from "lucide-react";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export function AboutFAQ() {
   const faqs = [
@@ -20,7 +21,7 @@ export function AboutFAQ() {
     },
     {
       q: "How does Upgrade Financial Group differ from traditional life insurance agencies?",
-      a: "Most traditional agencies sell old-fashioned policies that only pay out after you die. UFG is pioneer-focused on modern 'living benefits'—allowing you to accelerate up to 80%–100% of your death benefit while you are still alive if diagnosed with a critical illness, chronic condition, or terminal health event.",
+      a: "Most traditional agencies sell old-fashioned policies that only pay out after you die. UFG focuses on modern living benefits, allowing you to accelerate up to 80%–100% of your death benefit while you are still alive if diagnosed with a critical illness, chronic condition, or terminal health event.",
     },
     {
       q: "What age groups and life stages do you work with?",
@@ -32,7 +33,7 @@ export function AboutFAQ() {
     },
     {
       q: "How do I get started?",
-      a: "Getting started takes less than 15 minutes. You can schedule a confidential discovery call online, or call/text us directly at (714) 854-3451, (714) 930-3996, or (714) 930-3962 (all lines support both calls and SMS text messages). We’ll review your goals and present clear, comparison-ready recommendations with zero sales pressure.",
+      a: `Getting started takes less than 15 minutes. You can schedule a confidential discovery call online, email us at ${CONTACT_EMAIL}, or call/text us directly at (714) 854-3451, (714) 930-3996, or (714) 930-3962 (all lines support both calls and SMS text messages). We’ll review your goals and present clear, comparison-ready recommendations with zero sales pressure.`,
     },
   ];
 

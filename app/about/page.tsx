@@ -52,7 +52,7 @@ export default function AboutPage() {
 
       <main className="flex-grow w-full relative z-10">
 
-        {/* ── 1. CINEMATIC HERO SECTION ── */}
+        {/* 1. Hero Section */}
         <section className="relative pt-36 md:pt-48 pb-24 px-6 text-center overflow-hidden">
           
           {/* Background Video with smooth dark overlay */}
@@ -88,7 +88,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto font-normal">
-              Upgrade Financial Group is an independent network of licensed insurance professionals who believe your protection shouldn’t just pay out after you’re gone. We are committed to modern living benefits, fiduciary client advocacy, and multigenerational financial security.
+              Upgrade Financial Group is an independent network of licensed insurance professionals who believe your protection shouldn’t just pay out after you’re gone. We are committed to modern living benefits, independent client advocacy, and long-term financial security.
             </p>
 
             {/* Quick Action Buttons */}
@@ -137,25 +137,25 @@ export default function AboutPage() {
 
         </section>
 
-        {/* ── 2. FOUNDERS' SHARED MISSION & STORY ── */}
+        {/* 2. Founders' Shared Mission & Story */}
         <FoundersMission />
 
-        {/* ── 3. EXECUTIVE LEADERSHIP SPOTLIGHTS (BENJAMIN & MARISTEL) ── */}
+        {/* 3. Executive Leadership Spotlights */}
         <ExecutiveLeadership />
 
-        {/* ── 4. THE INDEPENDENT ADVANTAGE ── */}
+        {/* 4. The Independent Advantage */}
         <IndependentAdvantage />
 
-        {/* ── 4. OUR 4 CORE GUIDING PILLARS ── */}
+        {/* 5. Core Guiding Pillars */}
         <CorePillars />
 
-        {/* ── 5. ADVISORY ROADMAP / HOW WE WORK ── */}
+        {/* 6. Advisory Process */}
         <AdvisoryProcess />
 
-        {/* ── 6. AGENCY FAQ ── */}
+        {/* 7. FAQ */}
         <AboutFAQ />
 
-        {/* ── 7. FINAL HIGH-CONVERTING CTA SECTION ── */}
+        {/* 8. Final CTA Section */}
         <section className="border-t border-border/60 py-28 px-6 text-center relative z-10 bg-gradient-to-b from-background to-accent/20">
           <div className="max-w-4xl mx-auto">
             <div className="bg-primary/5 border-2 border-primary/25 p-10 md:p-16 rounded-[2.5rem] relative overflow-hidden shadow-2xl backdrop-blur-sm">

@@ -5,7 +5,7 @@ export function IndependentAdvantage() {
     {
       feature: "Who the Agent Works For",
       captive: "The Insurance Carrier (tied to corporate sales quotas)",
-      ufg: "You and Your Family (100% fiduciary client focus)",
+      ufg: "You and Your Family (client-first recommendations)",
     },
     {
       feature: "Carrier Options",

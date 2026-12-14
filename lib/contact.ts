@@ -31,6 +31,7 @@ export const CONTACT_PHONES: ContactPhone[] = [
 ];
 
 export const PRIMARY_PHONE = CONTACT_PHONES[0];
-export const CONTACT_EMAIL = "info@upgradefinancialgroup.com";
+export const CONTACT_EMAIL = "ceo@upgradefinancialgroup.com";
+export const CONTACT_EMAIL_HREF = `mailto:${CONTACT_EMAIL}`;
 export const SMS_CALL_NOTICE =
   "All phone numbers are capable of both voice calls and SMS text messages.";

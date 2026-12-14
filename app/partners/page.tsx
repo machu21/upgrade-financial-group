@@ -15,18 +15,18 @@ export default function PartnersPage() {
   const coreValues = [
     {
       icon: <Network className="w-6 h-6 text-primary" />,
-      title: "Vetted Ecosystem",
-      description: "We carefully select industry leaders across real estate, finance, education, and technology to ensure our network delivers unparalleled value."
+      title: "Vetted Partners",
+      description: "We work with established organizations across real estate, finance, and education so our clients get real, dependable value."
     },
     {
       icon: <ShieldCheck className="w-6 h-6 text-primary" />,
-      title: "Iron-Clad Security",
-      description: "Every partner in our ecosystem operates with the highest level of integrity, ensuring your assets and data are always protected."
+      title: "Built on Trust",
+      description: "Every partner we work with shares our commitment to transparency, ethical practices, and protecting client privacy."
     },
     {
       icon: <Handshake className="w-6 h-6 text-primary" />,
       title: "Mutual Growth",
-      description: "Our alliances are built on synergistic relationships, designed to scale operations and maximize wealth generation for everyone involved."
+      description: "We build long-term partnerships focused on steady growth and practical results for both clients and partner teams."
     }
   ];
 
@@ -64,7 +64,7 @@ export default function PartnersPage() {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed font-medium max-w-2xl mx-auto">
-            Upgrade Financial Group partners with elite organizations across the nation to provide comprehensive, secure, and highly efficient wealth-building, real estate, and education solutions.
+            Upgrade Financial Group works with trusted organizations across the country to offer practical financial protection, real estate, and education options.
           </p>
         </div>
 
@@ -192,13 +192,13 @@ export default function PartnersPage() {
             <h2 className="text-3xl md:text-4xl font-extrabold text-foreground">Why Partner With Us?</h2>
             <div className="w-20 h-1 bg-primary rounded-full" />
             <p className="text-lg text-muted-foreground leading-relaxed">
-              We are building a comprehensive ecosystem where financial protection meets tangible asset accumulation and CRM automation. By aligning with Upgrade Financial Group, you tap into a network designed for high-velocity growth.
+              We bring together financial protection, real estate opportunities, and practical business support under one roof. Partnering with Upgrade Financial Group connects your team with clients who are actively planning their future.
             </p>
             <ul className="space-y-4">
               {[
-                "Access to exclusive, high-converting lead pipelines",
-                "Shared resources and industry-leading training",
-                "Co-branded marketing and scalable infrastructure"
+                "Access to qualified client inquiries and referral pipelines",
+                "Shared resources and hands-on training",
+                "Co-branded marketing and practical operational support"
               ].map((item, i) => (
                 <li key={i} className="flex items-center gap-3 text-foreground font-medium">
                   <CheckCircle2 className="w-5 h-5 text-primary" /> {item}

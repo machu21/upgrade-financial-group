@@ -115,8 +115,7 @@ Alzheimer’s/Dementia, and Lifetime Income Retirement. </p>
                 </div>
               </div>
             ) : (
-              /* UNLOCKED STATE (Forced Light Mode) */
-              /* CHANGED: max-w-[450px] is now max-w-[500px] */
+              /* Unlocked comparison state */
               <div className="w-full max-w-[500px] border-[3px] border-primary/30 rounded-3xl p-5 sm:p-6 bg-white shadow-2xl relative animate-in fade-in flip-in-y duration-700">
 
                 {/* Header & Relock */}

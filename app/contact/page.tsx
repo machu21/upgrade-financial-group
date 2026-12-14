@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import { Mail, MapPin, Phone, MessageSquare, Smartphone, ShieldCheck, ArrowRight, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
-import { supabase } from "@/lib/supabase"; // Adjust this import path based on your folder structure
-import { CONTACT_PHONES } from "@/lib/contact";
+import { supabase } from "@/lib/supabase";
+import { CONTACT_EMAIL, CONTACT_EMAIL_HREF, CONTACT_PHONES } from "@/lib/contact";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -162,13 +162,13 @@ export default function ContactPage() {
                 </li>
                 
                 <li>
-                  <a href="mailto:info@upgradefinancialgroup.com" className="flex items-center gap-4 group">
+                  <a href={CONTACT_EMAIL_HREF} className="flex items-center gap-4 group">
                     <div className="w-12 h-12 rounded-full bg-background border border-border flex items-center justify-center group-hover:border-primary/50 group-hover:bg-primary/5 transition-all shadow-sm">
                       <Mail className="w-5 h-5 text-primary" />
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground font-medium mb-1">Email Us</p>
-                      <p className="text-lg font-bold text-foreground group-hover:text-primary transition-colors break-all">info@upgradefinancialgroup.com</p>
+                      <p className="text-lg font-bold text-foreground group-hover:text-primary transition-colors break-all">{CONTACT_EMAIL}</p>
                     </div>
                   </a>
                 </li>

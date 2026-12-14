@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Menu, X, ChevronDown, Phone, MessageSquare } from "lucide-react";
-import { CONTACT_PHONES } from "@/lib/contact";
+import { Menu, X, ChevronDown, Phone, MessageSquare, Mail } from "lucide-react";
+import { CONTACT_EMAIL, CONTACT_EMAIL_HREF, CONTACT_PHONES } from "@/lib/contact";
 
 export function Navbar() {
   const [isServicesOpen, setIsServicesOpen] = useState(false);
@@ -22,7 +22,6 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // NEW: Listener for the modal custom event
   useEffect(() => {
     const handleToggle = (e: any) => setNavVisible(e.detail);
     window.addEventListener("toggle-navbar", handleToggle);
@@ -109,6 +108,16 @@ export function Navbar() {
                   </div>
                 ))}
               </div>
+
+              <div className="mt-2 pt-2 border-t border-white/10">
+                <a
+                  href={CONTACT_EMAIL_HREF}
+                  className="flex items-center gap-2 p-1.5 rounded-xl bg-white/5 border border-white/5 hover:border-primary/40 text-xs text-muted-foreground hover:text-primary transition-colors"
+                >
+                  <Mail className="w-3.5 h-3.5 text-primary shrink-0" />
+                  <span className="truncate font-medium">{CONTACT_EMAIL}</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -175,13 +184,13 @@ export function Navbar() {
 
           {/* DESKTOP DROPDOWN: Our Products */}
           <div className="relative group py-2">
-            <Link
-              href=""
-              className="flex items-center gap-1 text-sm font-medium text-muted-foreground group-hover:text-primary transition-colors"
+            <button
+              type="button"
+              className="flex items-center gap-1 text-sm font-medium text-muted-foreground group-hover:text-primary transition-colors cursor-pointer"
             >
               Our Products
               <ChevronDown className="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" />
-            </Link>
+            </button>
 
             {/* Products Dropdown Panel */}
             <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
@@ -347,6 +356,14 @@ export function Navbar() {
                   </div>
                 </div>
               ))}
+              <a
+                href={CONTACT_EMAIL_HREF}
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-black/40 border border-white/5 hover:border-primary/40 text-xs font-semibold text-foreground hover:text-primary transition-colors"
+              >
+                <Mail className="w-3.5 h-3.5 text-primary shrink-0" />
+                <span className="truncate">{CONTACT_EMAIL}</span>
+              </a>
             </div>
           </div>
         </div>

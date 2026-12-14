@@ -65,7 +65,7 @@ export function FoundersMission() {
           </p>
         </div>
 
-        {/* Cinematic 2-Column Split: Portrait + Story */}
+        {/* 2-Column Split: Portrait + Story */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
 
           {/* Left Column: Visual Showcase (High-Res Executive Portrait) */}

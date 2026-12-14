@@ -7,7 +7,7 @@ export function WholeLifeAudience() {
       icon: Baby,
       title: "Parents & Grandparents",
       tag: "Child Head Start",
-      desc: "Lock in lifetime insurability and microscopic premium rates for children or grandchildren ages 10–18, creating a permanent college and wedding fund.",
+      desc: "Lock in lifetime insurability and low, predictable premium rates for children or grandchildren ages 10–18, building a permanent cash reserve for adulthood.",
       points: [
         "Guaranteed insurability riders as they grow older",
         "Cash value compounding for 50+ years ahead",
@@ -39,7 +39,7 @@ export function WholeLifeAudience() {
       points: [
         "100% tax-free death benefit payout under IRC §101(a)",
         "Bypasses probate court delays and legal disputes",
-        "Integrates seamlessly into Irrevocable Life Insurance Trusts (ILITs)",
+        "Works cleanly inside Irrevocable Life Insurance Trusts (ILITs)",
       ],
       color: "text-teal-400",
       bg: "bg-teal-500/10",
@@ -69,7 +69,7 @@ export function WholeLifeAudience() {
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <div className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-bold text-xs tracking-widest uppercase">
             <Users className="w-3.5 h-3.5" />
-            Strategic Compatibility
+            Who It Fits Best
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">

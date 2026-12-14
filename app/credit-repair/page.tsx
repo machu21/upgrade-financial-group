@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, Search, ShieldCheck, Clock, TrendingUp, Award, Loader2, AlertCircle, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
-import { supabase } from "@/lib/supabase"; // Make sure this path matches your setup
+import { supabase } from "@/lib/supabase";
 
 const details = [
   {
@@ -147,7 +147,7 @@ export default function CreditRepairPage() {
               <div>
                 <h2 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4 tracking-tight">Our Strategic Partners</h2>
                 <p className="text-muted-foreground text-lg leading-relaxed">
-                  We collaborate with industry leaders to provide unparalleled value. Join our network and scale your operations with us.
+                  We partner with trusted specialists to help clients strengthen their credit and overall financial standing.
                 </p>
               </div>
               
@@ -170,7 +170,7 @@ export default function CreditRepairPage() {
                   <div>
                     <h3 className="text-2xl font-bold text-foreground mb-2">Become an Affiliate</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">
-                      Partner with MCL Financial Services and Upgrade Financial Group to unlock exclusive benefits.
+                      Partner with MCL Financial Services and Upgrade Financial Group to offer credit restoration support to your clients.
                     </p>
                   </div>
                   

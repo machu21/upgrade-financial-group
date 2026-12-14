@@ -46,7 +46,7 @@ export default function IulPage() {
         {/* 7. FREQUENTLY ASKED QUESTIONS */}
         <IulFAQ />
 
-        {/* 8. HIGH-CONVERTING BOTTOM CTA */}
+        {/* 8. Bottom CTA */}
         <section className="border-t border-border/60 py-28 px-6 text-center relative z-10 bg-gradient-to-b from-background to-accent/20">
           <div className="max-w-4xl mx-auto">
             <div className="bg-primary/5 border-2 border-primary/25 p-10 md:p-16 rounded-[2.5rem] relative overflow-hidden shadow-2xl backdrop-blur-sm">

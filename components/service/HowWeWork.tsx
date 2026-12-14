@@ -56,7 +56,7 @@ export function HowWeWork() {
           </p>
         </div>
 
-        {/* 5-Step Process Grid */}
+        {/* 6-Step Process Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
           {steps.map((step, index) => (
             <div 

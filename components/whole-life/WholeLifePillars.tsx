@@ -102,7 +102,7 @@ export function WholeLifePillars() {
       statLabel: "Mutual Track Record",
       benefits: [
         "Reinvest dividends into 'Paid-Up Additions' (PUAs)",
-        "Dramatically supercharges cash accumulation and death benefit",
+        "Helps grow your cash value and death benefit faster",
         "Treated as non-taxable returns of premium by the IRS",
         "Option to receive dividends as annual cash disbursements"
       ]
@@ -148,7 +148,7 @@ export function WholeLifePillars() {
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground tracking-tight">
             How Whole Life Delivers <br />
-            <span className="text-primary">Uncompromising Certainty</span>
+            <span className="text-primary">Dependable Guarantees</span>
           </h2>
 
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">

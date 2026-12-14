@@ -13,7 +13,7 @@ import {
   Star,
   AlertCircle
 } from "lucide-react";
-import { supabase } from "@/lib/supabase"; // Make sure this path matches your project setup
+import { supabase } from "@/lib/supabase";
 
 export default function CreditRepairQuiz() {
   const router = useRouter();
